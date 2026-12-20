@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { useEffect, useState } from "react";
 import { Down, Icon } from "@/components/Icon";
-import type { Language } from "@/lib/i18n";
+import { translations, type Language } from "@/lib/i18n";
 
 const clock = new Intl.DateTimeFormat("pt-BR", {
   timeZone: "America/Sao_Paulo",
@@ -31,6 +31,7 @@ export default function Hero({
   failed: boolean;
 }) {
   const pt = language === "pt";
+  const { hero } = translations[language];
   return (
     <div className="intro" id="home" tabIndex={-1}>
       <div className="hero">
@@ -47,17 +48,11 @@ export default function Hero({
                 Frigo<em>.</em>
               </span>
             </h1>
-            <div className="role">
-              {pt ? "> Engenheiro de IA" : "> AI Engineer"}
-            </div>
-            <p>
-              {pt
-                ? "Sou engenheiro full stack e líder de IA. Crio sistemas multiagentes e aplicações em nuvem com Python e Next.js."
-                : "Full Stack Engineer and AI Lead building multi-agent systems and cloud applications with Python and Next.js."}
-            </p>
+            <div className="role">&gt; {hero.role}</div>
+            <p>{hero.tagline}</p>
             <div id="ctas">
-              <a className="primary" href="#projects">
-                {pt ? "Ver projetos" : "View projects"}
+              <a className="primary" href="#contact">
+                {hero.cta.contact}
                 <Down />
               </a>
               <a

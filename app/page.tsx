@@ -5,7 +5,7 @@ import Hero from "@/components/Hero";
 import Navbar from "@/components/Navbar";
 import Sections from "@/components/Sections";
 import { startFlight } from "@/lib/flight";
-import type { Language } from "@/lib/i18n";
+import { translations, type Language } from "@/lib/i18n";
 
 function subscribeMotion(update: () => void) {
   const motion = matchMedia("(prefers-reduced-motion: reduce)");
@@ -77,7 +77,7 @@ export default function Home() {
         <Sections language={language} />
       </main>
       <footer>
-        © 2026 Alan Frigo
+        <span>© 2026 Alan Frigo — {translations[language].footer.rights}</span>
         <a href="#home">{pt ? "Voltar ao topo ↑" : "Back to top ↑"}</a>
       </footer>
     </>

@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { Arrow, Icon } from "@/components/Icon";
-import { sections, type Language } from "@/lib/i18n";
+import { sections, translations, type Language } from "@/lib/i18n";
 
 type NavbarProps = {
   language: Language;
@@ -51,9 +51,9 @@ export default function Navbar({
           af<span>.</span>
         </a>
         <nav id="navigation">
-          {sections.map((section, i) => (
-            <a key={section.id} href={`#${section.id}`} className={`item${i}`}>
-              {section[language]}
+          {sections.map((id) => (
+            <a key={id} href={`#${id}`}>
+              {translations[language].nav[id]}
             </a>
           ))}
         </nav>
@@ -83,7 +83,7 @@ export default function Navbar({
             <span>{pt ? "/ EN" : "/ PT"}</span>
           </button>
           <a id="topcontact" href="#contact">
-            {pt ? "Conversar" : "Let’s talk"}
+            {translations[language].hero.cta.contact}
             <Arrow />
           </a>
           <button
