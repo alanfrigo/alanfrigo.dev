@@ -61,12 +61,13 @@ Projects I've built:
           role: "Co-Founder",
           period: "November 2024 - Present",
           location: "Sheridan, Wyoming, USA",
-          description: `I co-founded a media company and led the technical side of acquiring and rebuilding three gaming blogs (OutsiderGaming, LeagueFeed, LeagueTips).
+          description: `I co-founded a media company and led the technical side of acquiring and rebuilding three gaming blogs (OutsiderGaming, LeagueFeed, LeagueTips). I migrated all three blogs to Next.js.
 
 I migrated the servers to OVHCloud Bare Metal and set up containerized infrastructure with Docker and EasyPanel, which made the sites faster and easier to scale. I also wrote custom WordPress plugins and set up analytics with Matomo and Google Analytics.
 
 I ran SEO across all three sites, including on-page work, content structure, and link building, and grew overall traffic by 20%.`,
           technologies: [
+            "Next.js",
             "Docker",
             "EasyPanel",
             "WordPress",
@@ -395,12 +396,13 @@ Projetos que desenvolvi:
           role: "Co-Fundador",
           period: "Novembro 2024 - Presente",
           location: "Sheridan, Wyoming, EUA",
-          description: `Co-fundei uma empresa de mídia e liderei a parte técnica da aquisição e reconstrução de três blogs de games (OutsiderGaming, LeagueFeed, LeagueTips).
+          description: `Co-fundei uma empresa de mídia e liderei a parte técnica da aquisição e reconstrução de três blogs de games (OutsiderGaming, LeagueFeed, LeagueTips). Migrei os três blogs para Next.js.
 
 Migrei os servidores para OVHCloud Bare Metal e montei a infraestrutura containerizada com Docker e EasyPanel, o que deixou os sites mais rápidos e fáceis de escalar. Também escrevi plugins WordPress customizados e configurei analytics com Matomo e Google Analytics.
 
 Cuidei do SEO dos três sites, incluindo otimizações on-page, estrutura de conteúdo e link building, e aumentei o tráfego geral em 20%.`,
           technologies: [
+            "Next.js",
             "Docker",
             "EasyPanel",
             "WordPress",
